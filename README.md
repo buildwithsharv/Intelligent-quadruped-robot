@@ -1,9 +1,5 @@
-# Intelligent-quadruped-robot
-Development of an  intelligent quadruped robot 
-
 # Intelligent Quadruped Robot
-
-**An Embedded Systems, Instrumentation and Intelligent Robotics Project**
+Development of an  intelligent quadruped robot 
 
 ## Project Overview
 
