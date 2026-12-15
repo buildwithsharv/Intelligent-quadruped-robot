@@ -352,6 +352,20 @@ The following evidence should be added after hardware validation:
 - I2C device scan results.
 - Test records for each servo and sensor.
 
+## 13.1 Third-Party Reference Images
+
+The repository includes third-party reference images in
+[hardware/reference-images.md](../hardware/reference-images.md). These images
+are visual examples only:
+
+![Third-party prototype wiring reference](../hardware/reference-images/prototype_wiring.jpeg)
+
+![Third-party circuit schematic reference](../hardware/reference-images/circuit_schematic.png)
+
+The source repository uses a 12-DOF robot and 3S LiPo power system. Its
+schematic and wiring photo must not be treated as this project's verified
+8-servo circuit.
+
 ## 14. Completion Checklist
 
 - [ ] Exact ESP32 board verified

@@ -47,7 +47,7 @@ generates control signals; it does not provide servo motor power.
 ## Repository Structure
 
 - `docs/` — Architecture, design, roadmap, and foam cut layout
-- `hardware/` — Hardware bill of materials and component references
+- `hardware/` — Hardware bill of materials and labeled third-party reference images
 
 ## Current Status
 

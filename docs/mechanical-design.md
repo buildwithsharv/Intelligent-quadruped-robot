@@ -33,6 +33,16 @@ measurement limitations are recorded in
 The foam layout is a current fabrication reference, not a confirmed full
 robot dimension specification.
 
+## 2.2 Third-Party Visual References
+
+The repository includes third-party full-robot images in
+[hardware/reference-images.md](../hardware/reference-images.md). They show a
+different 12-DOF robot and are visual references only.
+
+![Third-party quadruped top view](../hardware/reference-images/quadruped_top_view.jpeg)
+
+![Third-party quadruped front view](../hardware/reference-images/quadruped_front_view.jpeg)
+
 ## 3. Mechanical Structure
 
 ### 3.1 Central Body
