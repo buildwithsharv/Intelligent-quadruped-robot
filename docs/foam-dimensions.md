@@ -7,10 +7,10 @@ derived from the PDF geometry using the page's 210 x 297 mm A4 size.
 
 | Part | Quantity | Width | Height | Notes |
 |---|---:|---:|---:|---|
-| Main rectangular piece | 1 | 115.84 mm | 78.83 mm | Large rectangular panel |
-| Small rectangular piece | 4 | 49.77 mm | 22.12 mm | Each piece has two circular holes |
-| Leg-shaped piece | 4 | 62.85 mm | 25.03 mm | Each piece has two small holes |
-| U-shaped piece | 4 | 40.95 mm | 30.14 mm | Each piece has two small holes |
+| Main rectangular piece | 1 | 120.00 mm | 80.00 mm | Large rectangular panel |
+| Small rectangular piece | 4 | 50.00 mm | 20.00 mm | Each piece has two circular holes |
+| Leg-shaped piece | 4 | 60.00 mm | 25.00 mm | Each piece has two small holes |
+| U-shaped piece | 4 | 40.00 mm | 30.00 mm | Each piece has two small holes |
 
 The drawing contains 13 cut pieces in total:
 
@@ -23,9 +23,9 @@ The drawing contains 13 cut pieces in total:
 
 | Hole type | Approximate diameter |
 |---|---:|
-| Small rectangular-piece holes | 6.91 mm |
-| Small holes in leg-shaped pieces | 0.91 mm |
-| Small holes in U-shaped pieces | 0.91 mm |
+| Small rectangular-piece holes | 6.00 mm |
+| Small holes in leg-shaped pieces | 1.00 mm |
+| Small holes in U-shaped pieces | 1.00 mm |
 
 ## Measurement Status
 
