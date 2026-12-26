@@ -28,7 +28,6 @@ separate servo power and controller/sensor power.
 | 8 servo motors | Two joints per leg |
 | IMU | Orientation measurement |
 | Distance sensor | Obstacle-distance measurement |
-| INA219 / equivalent | Voltage and current measurement |
 | ESP32-CAM (optional) | Future visual sensing |
 
 **Power note:** Servo power must use a separately rated supply. The PCA9685
